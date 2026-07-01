@@ -1,0 +1,24 @@
+# Generated output
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Personal data (auto-created by the agent on first run)
+errors/log.txt
+processed/parsed_links.md
+
+# Claude Code local settings
+.claude/
+
+# Environment / virtualenv
+.env
+venv/
+.venv/
+
+# Editors
+.vscode/
+.idea/
+*.swp

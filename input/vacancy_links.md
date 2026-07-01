@@ -1,0 +1,12 @@
+https://hh.ru/vacancy/134703512
+https://hh.ru/vacancy/134717265
+https://nl.linkedin.com/jobs/view/senior-product-manager-at-aris-4400563617/
+https://nl.linkedin.com/jobs/view/senior-product-manager-aml-compliance-saas-up-to-eur-110k-amsterdam-at-bluebird-4432214374
+https://nl.linkedin.com/jobs/view/senior-product-manager-automation-approval-workflows-at-bynder-4398538009/
+https://nl.linkedin.com/jobs/view/product-owner-healthcare-intelligence-platform-at-logex-netherlands-4427940569
+https://nl.linkedin.com/jobs/view/product-owner-payments-finance-ai-first-at-roomraccoon-hotel-tech-4417634386
+https://nl.linkedin.com/jobs/view/senior-product-owner-at-octave-4421797322
+https://nl.linkedin.com/jobs/view/product-owner-at-change-4413805918
+https://nl.linkedin.com/jobs/view/senior-product-manager-ai-analytics-at-jetbrains-4406086614/
+https://nl.linkedin.com/jobs/view/senior-product-manager-at-eagle-eye-networks-4411351916/
+https://nl.linkedin.com/jobs/view/sr-product-manager-lakeflow-at-databricks-4305371806/
